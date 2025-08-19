@@ -1,0 +1,262 @@
+/* css font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* global */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* navbar */ 
+nav {
+    background-color: rgb(119, 132, 156);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+    height: 178px;
+}
+
+ul {
+    display: flex;
+    gap: 3rem;
+}
+
+li {
+    list-style: none;
+}
+
+li a {
+    text-align: center;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+nav a:hover {
+    color: white;
+    background-color: black;
+}
+
+/* hero */
+#hero {
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+    background-color: whitesmoke
+}
+
+.kiri {
+    width: 60%;
+}
+
+.kanan {
+    display: flex;
+    justify-content: flex-end;
+    width: 40%;
+}
+.kanan img {
+    width: 300px;
+    border-radius: 2rem;
+}
+
+.button {
+    margin-top: 2rem;
+    display: flex;
+}
+
+.button a {
+    text-decoration: none;
+    color: rgb(68, 68, 200);
+    border: 2px solid rgb(85, 85, 251);
+    padding: 0.5rem 1rem;
+    margin-right: 2rem;
+    border-radius: 5px;
+}
+
+.button a:hover {
+    background-color: rgb(85, 85, 227);
+    color: azure;
+}
+
+/* section: skills */
+#skills {
+    text-align: center;
+    padding: 5rem 0 10rem 0;
+    background-color: whitesmoke;
+}
+#skills h2 {
+    font-size: 35px;
+}
+
+.skill img {
+    width: 30px;
+}
+
+.skill {
+    border: 2px solid lightgray;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-radius: 1rem;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+#skills p {
+    color: black;
+    
+}
+
+/* about me */
+#about-me h2 {
+    font-size: 35px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.profil-card img {
+    width: 200px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.profil-card {
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 78%;
+    padding: 4rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+
+.pekerjaan {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.deskripsi {
+    font-style: normal;
+    color: #444;
+    font-size: 0.9rem;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.profil-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-10px);
+    transition: transform 0.3s ease;
+}
+
+/* Section: contact */
+#contact {
+ margin-top: 4rem   
+}
+#contact h2 {
+    font-size: 35px;
+    text-align: center;
+    color: white;
+    margin-top: 0%;
+}
+.contact-card {
+    background-color: rgb(119, 132, 156);
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+    
+}
+
+#contact p {
+    align-items: center;
+    
+}
+
+
+
+/* responsive css */
+@media only screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+        .menu a {
+        font-size: small;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #hero {
+        flex-direction: column-reverse;
+        padding: 1rem;
+    }
+
+    .kiri {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    .kiri h1 {
+        margin-top: 2rem;
+    }
+
+    .kanan {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .button {
+        flex-direction: column;
+        gap: 2rem;
+        font-size: medium;
+        border-radius: 5rem;
+    }
+
+    .kanan img {
+        margin-top: 3rem;
+    }
+
+    .profil-card {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    .profil-card img {
+        border-radius: 50%;
+    }
+
+
+}
+
+    
+
+    
+
+
+
+
